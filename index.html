@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hospital/Clinic Patient Portal</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="header-content">
+          <div class="header-left">
+            <div class="logo-icon">
+              <span class="icon">+</span>
+            </div>
+            <div class="logo-text">
+              <h1>HealthCare Portal</h1>
+              <p>Your health, simplified</p>
+            </div>
+          </div>
+
+          <div class="header-right">
+            <button class="icon-button">
+              <span class="icon">🔔</span>
+              <span class="notification-dot"></span>
+            </button>
+            <button class="icon-button">
+              <span class="icon">⚙️</span>
+            </button>
+            <div class="user-profile">
+              <div class="avatar">
+                <img
+                  src="https://api.dicebear.com/7.x/avataaars/svg?seed=patient"
+                  alt="User"
+                />
+              </div>
+              <div class="user-info">
+                <p class="user-name">John Smith</p>
+                <p class="user-id">ID: PAT-2024-1847</p>
+              </div>
+            </div>
+            <button class="icon-button">
+              <span class="icon">→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <div class="container">
+        <!-- Welcome Card -->
+        <div class="welcome-card">
+          <div class="welcome-content">
+            <div class="welcome-text">
+              <h2>Welcome back, John!</h2>
+              <p>Here's your health overview for today</p>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-card">
+                <p class="stat-number">2</p>
+                <p class="stat-label">Upcoming</p>
+              </div>
+              <div class="stat-card">
+                <p class="stat-number">3</p>
+                <p class="stat-label">Active Rx</p>
+              </div>
+              <div class="stat-card">
+                <p class="stat-number">A+</p>
+                <p class="stat-label">Blood Type</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Appointments Section -->
+        <section class="section">
+          <h3 class="section-title">Upcoming Appointments</h3>
+          <div class="cards-grid">
+            <!-- Appointment Card 1 -->
+            <div class="appointment-card upcoming">
+              <div class="card-header">
+                <div class="doctor-info">
+                  <div class="doctor-avatar">
+                    <img
+                      src="https://api.dicebear.com/7.x/avataaars/svg?seed=sarah"
+                      alt="Doctor"
+                    />
+                  </div>
+                  <div>
+                    <h4>Dr. Sarah Johnson</h4>
+                    <p class="specialty">Cardiologist</p>
+                  </div>
+                </div>
+                <span class="badge badge-green">Upcoming</span>
+              </div>
+              <div class="appointment-details">
+                <div class="detail-item">
+                  <span class="detail-icon">📅</span>
+                  <span>Nov 25, 2024</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-icon">🕐</span>
+                  <span>10:30 AM</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-icon">📍</span>
+                  <span>Building A, Room 302</span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-primary">View Details</button>
+                <button class="btn btn-outline">Reschedule</button>
+              </div>
+            </div>
+
+            <!-- Appointment Card 2 -->
+            <div class="appointment-card upcoming">
+              <div class="card-header">
+                <div class="doctor-info">
+                  <div class="doctor-avatar">
+                    <img
+                      src="https://api.dicebear.com/7.x/avataaars/svg?seed=michael"
+                      alt="Doctor"
+                    />
+                  </div>
+                  <div>
+                    <h4>Dr. Michael Chen</h4>
+                    <p class="specialty">General Practitioner</p>
+                  </div>
+                </div>
+                <span class="badge badge-green">Upcoming</span>
+              </div>
+              <div class="appointment-details">
+                <div class="detail-item">
+                  <span class="detail-icon">📅</span>
+                  <span>Nov 28, 2024</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-icon">🕐</span>
+                  <span>2:00 PM</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-icon">💻</span>
+                  <span>Virtual Consultation</span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-primary">Join Call</button>
+                <button class="btn btn-outline">Reschedule</button>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="section-title section-title-space">Past Appointments</h3>
+          <div class="cards-grid">
+            <!-- Past Appointment Card -->
+            <div class="appointment-card">
+              <div class="card-header">
+                <div class="doctor-info">
+                  <div class="doctor-avatar">
+                    <img
+                      src="https://api.dicebear.com/7.x/avataaars/svg?seed=emily"
+                      alt="Doctor"
+                    />
+                  </div>
+                  <div>
+                    <h4>Dr. Emily Rodriguez</h4>
+                    <p class="specialty">Dermatologist</p>
+                  </div>
+                </div>
+                <span class="badge badge-gray">Completed</span>
+              </div>
+              <div class="appointment-details">
+                <div class="detail-item">
+                  <span class="detail-icon">📅</span>
+                  <span>Nov 15, 2024</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-icon">🕐</span>
+                  <span>11:00 AM</span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-outline full-width">View Summary</button>
+              </div>
+            </div>
+
+            <!-- Book New Appointment Card -->
+            <div class="new-appointment-card">
+              <div class="icon-circle">
+                <span class="big-icon">📅</span>
+              </div>
+              <h4>Book New Appointment</h4>
+              <p>Schedule your next visit with our healthcare providers</p>
+              <button class="btn btn-primary">Schedule Now</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Prescriptions Section -->
+        <section class="section">
+          <div class="section-header">
+            <h3 class="section-title">Active Prescriptions</h3>
+            <button class="btn btn-outline btn-sm">
+              <span class="btn-icon">⬇️</span>
+              Download All
+            </button>
+          </div>
+          <div class="prescriptions-grid">
+            <!-- Prescription Card 1 -->
+            <div class="prescription-card active">
+              <div class="prescription-header">
+                <div class="pill-icon green">
+                  <span>💊</span>
+                </div>
+                <span class="badge badge-green">Active</span>
+              </div>
+              <div class="prescription-content">
+                <h4>Lisinopril</h4>
+                <p class="dosage">10mg - Once daily</p>
+                <div class="prescription-info">
+                  <div class="info-item">
+                    <span class="info-icon">👨‍⚕️</span>
+                    <span>Dr. Sarah Johnson</span>
+                  </div>
+                  <div class="info-item">
+                    <span class="info-icon">📅</span>
+                    <span>Oct 1, 2024 - Jan 1, 2025</span>
+                  </div>
+                </div>
+                <div class="instructions">
+                  <span class="instruction-icon">ℹ️</span>
+                  <p>Take with food in the morning. Avoid grapefruit.</p>
+                </div>
+                <div class="progress-section">
+                  <div class="progress-label">
+                    <span>Progress</span>
+                    <span>65%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 65%"></div>
+                  </div>
+                </div>
+                <div class="refills">
+                  <span class="refill-icon">🔄</span>
+                  <span>2 refills left</span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-primary">Refill</button>
+                <button class="btn btn-outline">Details</button>
+              </div>
+            </div>
+
+            <!-- Prescription Card 2 -->
+            <div class="prescription-card expiring">
+              <div class="prescription-header">
+                <div class="pill-icon yellow">
+                  <span>💊</span>
+                </div>
+                <span class="badge badge-yellow">Expiring</span>
+              </div>
+              <div class="prescription-content">
+                <h4>Metformin</h4>
+                <p class="dosage">500mg - Twice daily</p>
+                <div class="prescription-info">
+                  <div class="info-item">
+                    <span class="info-icon">👨‍⚕️</span>
+                    <span>Dr. Michael Chen</span>
+                  </div>
+                  <div class="info-item">
+                    <span class="info-icon">📅</span>
+                    <span>Sep 15, 2024 - Dec 15, 2024</span>
+                  </div>
+                </div>
+                <div class="instructions">
+                  <span class="instruction-icon">ℹ️</span>
+                  <p>Take with meals. Monitor blood sugar levels regularly.</p>
+                </div>
+                <div class="progress-section">
+                  <div class="progress-label">
+                    <span>Progress</span>
+                    <span>90%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 90%"></div>
+                  </div>
+                </div>
+                <div class="refills">
+                  <span class="refill-icon">🔄</span>
+                  <span>0 refills left</span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-primary">Refill</button>
+                <button class="btn btn-outline">Details</button>
+              </div>
+            </div>
+
+            <!-- Prescription Card 3 -->
+            <div class="prescription-card active">
+              <div class="prescription-header">
+                <div class="pill-icon green">
+                  <span>💊</span>
+                </div>
+                <span class="badge badge-green">Active</span>
+              </div>
+              <div class="prescription-content">
+                <h4>Atorvastatin</h4>
+                <p class="dosage">20mg - Once daily at bedtime</p>
+                <div class="prescription-info">
+                  <div class="info-item">
+                    <span class="info-icon">👨‍⚕️</span>
+                    <span>Dr. Sarah Johnson</span>
+                  </div>
+                  <div class="info-item">
+                    <span class="info-icon">📅</span>
+                    <span>Nov 1, 2024 - Feb 1, 2025</span>
+                  </div>
+                </div>
+                <div class="instructions">
+                  <span class="instruction-icon">ℹ️</span>
+                  <p>
+                    Take before bedtime. Avoid excessive alcohol consumption.
+                  </p>
+                </div>
+                <div class="progress-section">
+                  <div class="progress-label">
+                    <span>Progress</span>
+                    <span>30%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 30%"></div>
+                  </div>
+                </div>
+                <div class="refills">
+                  <span class="refill-icon">🔄</span>
+                  <span>3 refills left</span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-primary">Refill</button>
+                <button class="btn btn-outline">Details</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Medical History Section -->
+        <section class="section">
+          <div class="section-header">
+            <h3 class="section-title">Medical Records Timeline</h3>
+            <button class="btn btn-outline btn-sm">
+              <span class="btn-icon">⬇️</span>
+              Export History
+            </button>
+          </div>
+
+          <div class="timeline">
+            <!-- Timeline Item 1 -->
+            <div class="timeline-item">
+              <div class="timeline-icon blue">
+                <span>📋</span>
+              </div>
+              <div class="timeline-content">
+                <div class="history-card">
+                  <div class="history-header">
+                    <div>
+                      <h4>Annual Physical Examination</h4>
+                      <span class="badge badge-outline">Visit</span>
+                    </div>
+                  </div>
+                  <div class="history-meta">
+                    <span>Nov 15, 2024</span>
+                    <span>•</span>
+                    <span>Dr. Michael Chen</span>
+                  </div>
+                  <p class="history-summary">
+                    Routine annual checkup. Patient in good health overall.
+                  </p>
+                  <div class="diagnosis-box">
+                    <span class="diagnosis-label">Diagnosis: </span>
+                    <span>No significant findings</span>
+                  </div>
+                  <div class="vitals-grid">
+                    <div class="vital-card red">
+                      <span class="vital-icon">❤️</span>
+                      <div>
+                        <p class="vital-label">Blood Pressure</p>
+                        <p class="vital-value">120/80 mmHg</p>
+                      </div>
+                    </div>
+                    <div class="vital-card blue">
+                      <span class="vital-icon">💓</span>
+                      <div>
+                        <p class="vital-label">Heart Rate</p>
+                        <p class="vital-value">72 bpm</p>
+                      </div>
+                    </div>
+                    <div class="vital-card orange">
+                      <span class="vital-icon">🌡️</span>
+                      <div>
+                        <p class="vital-label">Temperature</p>
+                        <p class="vital-value">98.6°F</p>
+                      </div>
+                    </div>
+                    <div class="vital-card green">
+                      <span class="vital-icon">⚖️</span>
+                      <div>
+                        <p class="vital-label">Weight</p>
+                        <p class="vital-value">175 lbs</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="documents">
+                    <p class="documents-title">Documents</p>
+                    <div class="document-item">
+                      <div class="document-info">
+                        <span class="doc-icon">📄</span>
+                        <span>Physical_Exam_Report.pdf</span>
+                      </div>
+                      <button class="icon-button">
+                        <span>⬇️</span>
+                      </button>
+                    </div>
+                    <div class="document-item">
+                      <div class="document-info">
+                        <span class="doc-icon">📄</span>
+                        <span>Lab_Results.pdf</span>
+                      </div>
+                      <button class="icon-button">
+                        <span>⬇️</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Timeline Item 2 -->
+            <div class="timeline-item">
+              <div class="timeline-icon purple">
+                <span>🔬</span>
+              </div>
+              <div class="timeline-content">
+                <div class="history-card">
+                  <div class="history-header">
+                    <div>
+                      <h4>Blood Work - Lipid Panel</h4>
+                      <span class="badge badge-outline">Lab</span>
+                    </div>
+                  </div>
+                  <div class="history-meta">
+                    <span>Oct 28, 2024</span>
+                    <span>•</span>
+                    <span>HealthLab Diagnostics</span>
+                  </div>
+                  <p class="history-summary">
+                    Comprehensive metabolic panel and lipid profile completed.
+                  </p>
+                  <div class="diagnosis-box">
+                    <span class="diagnosis-label">Diagnosis: </span>
+                    <span>Results within normal range</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Timeline Item 3 -->
+            <div class="timeline-item">
+              <div class="timeline-icon green">
+                <span>🩻</span>
+              </div>
+              <div class="timeline-content">
+                <div class="history-card">
+                  <div class="history-header">
+                    <div>
+                      <h4>Chest X-Ray</h4>
+                      <span class="badge badge-outline">Imaging</span>
+                    </div>
+                  </div>
+                  <div class="history-meta">
+                    <span>Sep 12, 2024</span>
+                    <span>•</span>
+                    <span>City Medical Imaging Center</span>
+                  </div>
+                  <p class="history-summary">
+                    Routine chest radiograph ordered as pre-operative
+                    assessment.
+                  </p>
+                  <div class="diagnosis-box">
+                    <span class="diagnosis-label">Diagnosis: </span>
+                    <span>No acute cardiopulmonary abnormality</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Timeline Item 4 -->
+            <div class="timeline-item">
+              <div class="timeline-icon pink">
+                <span>💉</span>
+              </div>
+              <div class="timeline-content">
+                <div class="history-card">
+                  <div class="history-header">
+                    <div>
+                      <h4>Influenza Vaccine</h4>
+                      <span class="badge badge-outline">Vaccination</span>
+                    </div>
+                  </div>
+                  <div class="history-meta">
+                    <span>Aug 5, 2024</span>
+                    <span>•</span>
+                    <span>Dr. Sarah Johnson</span>
+                  </div>
+                  <p class="history-summary">
+                    Annual flu vaccination administered.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Summary Stats -->
+          <div class="summary-stats">
+            <div class="stat-box blue">
+              <p class="stat-big">12</p>
+              <p class="stat-small">Total Visits</p>
+            </div>
+            <div class="stat-box purple">
+              <p class="stat-big">8</p>
+              <p class="stat-small">Lab Tests</p>
+            </div>
+            <div class="stat-box green">
+              <p class="stat-big">4</p>
+              <p class="stat-small">Imaging Studies</p>
+            </div>
+            <div class="stat-box pink">
+              <p class="stat-big">15</p>
+              <p class="stat-small">Vaccinations</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
